@@ -1,0 +1,1216 @@
+{
+  "info": {
+    "_postman_id": "aea82dc2-8425-40b4-95b7-301b146fe56a",
+    "name": "QA Training",
+    "description": "### Welcome to Postman! This is your first collection.\n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests  \n• Test your API in real-world scenarios  \n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54760261",
+    "_collection_link": "https://go.postman.co/collection/54760261-aea82dc2-8425-40b4-95b7-301b146fe56a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET",
+      "item": [
+        {
+          "name": "GET Fetch All Products",
+          "item": [
+            {
+              "name": "All",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": [
+                {
+                  "name": "Success All",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "https://estudo-api-eight.vercel.app/api/products",
+                      "protocol": "https",
+                      "host": [
+                        "estudo-api-eight",
+                        "vercel",
+                        "app"
+                      ],
+                      "path": [
+                        "api",
+                        "products"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": ":status",
+                      "value": 200
+                    },
+                    {
+                      "key": "age",
+                      "value": "0"
+                    },
+                    {
+                      "key": "cache-control",
+                      "value": "public, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "content-type",
+                      "value": "application/json; charset=utf-8"
+                    },
+                    {
+                      "key": "date",
+                      "value": "Fri, 15 May 2026 14:55:45 GMT"
+                    },
+                    {
+                      "key": "etag",
+                      "value": "\"yw1oqqnc4aa3\""
+                    },
+                    {
+                      "key": "server",
+                      "value": "Vercel"
+                    },
+                    {
+                      "key": "strict-transport-security",
+                      "value": "max-age=63072000; includeSubDomains; preload"
+                    },
+                    {
+                      "key": "x-matched-path",
+                      "value": "/api/products"
+                    },
+                    {
+                      "key": "x-total-count",
+                      "value": "2"
+                    },
+                    {
+                      "key": "x-vercel-cache",
+                      "value": "MISS"
+                    },
+                    {
+                      "key": "x-vercel-enable-rewrite-caching",
+                      "value": "1"
+                    },
+                    {
+                      "key": "x-vercel-id",
+                      "value": "cdg1::iad1::lsmjj-1778856944238-a43e19e7777f"
+                    },
+                    {
+                      "key": "content-length",
+                      "value": "368"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n    {\n        \"id\": 1,\n        \"name\": \"Microfone Condensador #297\",\n        \"description\": \"Edição limitada com acabamento premium.\",\n        \"price\": 477.84,\n        \"quantity\": 24,\n        \"active\": true,\n        \"createdAt\": \"2026-05-15T14:55:45.112Z\"\n    },\n    {\n        \"id\": 2,\n        \"name\": \"Cadeira Ergonômica #338\",\n        \"description\": \"Edição limitada com acabamento premium.\",\n        \"price\": 123.6,\n        \"quantity\": 51,\n        \"active\": true,\n        \"createdAt\": \"2026-05-15T14:55:45.115Z\"\n    }\n]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "GET Details Products",
+          "item": [
+            {
+              "name": "Success",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": [
+                {
+                  "name": "Success 1",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "https://estudo-api-eight.vercel.app/api/products/1",
+                      "protocol": "https",
+                      "host": [
+                        "estudo-api-eight",
+                        "vercel",
+                        "app"
+                      ],
+                      "path": [
+                        "api",
+                        "products",
+                        "1"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": ":status",
+                      "value": 200
+                    },
+                    {
+                      "key": "age",
+                      "value": "0"
+                    },
+                    {
+                      "key": "cache-control",
+                      "value": "public, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "content-type",
+                      "value": "application/json; charset=utf-8"
+                    },
+                    {
+                      "key": "date",
+                      "value": "Wed, 13 May 2026 12:15:24 GMT"
+                    },
+                    {
+                      "key": "etag",
+                      "value": "\"d71clyiqcc4f\""
+                    },
+                    {
+                      "key": "server",
+                      "value": "Vercel"
+                    },
+                    {
+                      "key": "strict-transport-security",
+                      "value": "max-age=63072000; includeSubDomains; preload"
+                    },
+                    {
+                      "key": "x-matched-path",
+                      "value": "/api/products/[id]"
+                    },
+                    {
+                      "key": "x-vercel-cache",
+                      "value": "MISS"
+                    },
+                    {
+                      "key": "x-vercel-enable-rewrite-caching",
+                      "value": "1"
+                    },
+                    {
+                      "key": "x-vercel-id",
+                      "value": "cdg1::iad1::p44xm-1778674524818-a44894e20057"
+                    },
+                    {
+                      "key": "content-length",
+                      "value": "160"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"id\": 1,\n    \"name\": \"Placa de Vídeo #390\",\n    \"description\": \"Com garantia de 2 anos.\",\n    \"price\": 490.08,\n    \"quantity\": 31,\n    \"active\": true,\n    \"createdAt\": \"2026-05-13T12:08:30.216Z\"\n}"
+                },
+                {
+                  "name": "Success 2",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "https://estudo-api-eight.vercel.app/api/products/2",
+                      "protocol": "https",
+                      "host": [
+                        "estudo-api-eight",
+                        "vercel",
+                        "app"
+                      ],
+                      "path": [
+                        "api",
+                        "products",
+                        "2"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": ":status",
+                      "value": 200
+                    },
+                    {
+                      "key": "age",
+                      "value": "0"
+                    },
+                    {
+                      "key": "cache-control",
+                      "value": "public, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "content-type",
+                      "value": "application/json; charset=utf-8"
+                    },
+                    {
+                      "key": "date",
+                      "value": "Wed, 13 May 2026 12:15:45 GMT"
+                    },
+                    {
+                      "key": "etag",
+                      "value": "\"eg13c12jnk4x\""
+                    },
+                    {
+                      "key": "server",
+                      "value": "Vercel"
+                    },
+                    {
+                      "key": "strict-transport-security",
+                      "value": "max-age=63072000; includeSubDomains; preload"
+                    },
+                    {
+                      "key": "x-matched-path",
+                      "value": "/api/products/[id]"
+                    },
+                    {
+                      "key": "x-vercel-cache",
+                      "value": "MISS"
+                    },
+                    {
+                      "key": "x-vercel-enable-rewrite-caching",
+                      "value": "1"
+                    },
+                    {
+                      "key": "x-vercel-id",
+                      "value": "cdg1::iad1::xbt6w-1778674545331-6999a27bb3c7"
+                    },
+                    {
+                      "key": "content-length",
+                      "value": "180"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"id\": 2,\n    \"name\": \"Teclado Mecânico #597\",\n    \"description\": \"Edição limitada com acabamento premium.\",\n    \"price\": 220.05,\n    \"quantity\": 50,\n    \"active\": true,\n    \"createdAt\": \"2026-05-13T12:08:30.218Z\"\n}"
+                }
+              ]
+            },
+            {
+              "name": "Not Found",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "https://jsonplaceholder.typicode.com/users/999",
+                  "protocol": "https",
+                  "host": [
+                    "jsonplaceholder",
+                    "typicode",
+                    "com"
+                  ],
+                  "path": [
+                    "users",
+                    "999"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Not Found",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "https://estudo-api-eight.vercel.app/api/products/3",
+                      "protocol": "https",
+                      "host": [
+                        "estudo-api-eight",
+                        "vercel",
+                        "app"
+                      ],
+                      "path": [
+                        "api",
+                        "products",
+                        "3"
+                      ]
+                    }
+                  },
+                  "status": "Not Found",
+                  "code": 404,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": ":status",
+                      "value": 404
+                    },
+                    {
+                      "key": "age",
+                      "value": "0"
+                    },
+                    {
+                      "key": "cache-control",
+                      "value": "public, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "content-type",
+                      "value": "application/json; charset=utf-8"
+                    },
+                    {
+                      "key": "date",
+                      "value": "Wed, 13 May 2026 12:16:13 GMT"
+                    },
+                    {
+                      "key": "etag",
+                      "value": "\"16iz8bxhw4z17\""
+                    },
+                    {
+                      "key": "server",
+                      "value": "Vercel"
+                    },
+                    {
+                      "key": "strict-transport-security",
+                      "value": "max-age=63072000; includeSubDomains; preload"
+                    },
+                    {
+                      "key": "x-matched-path",
+                      "value": "/api/products/[id]"
+                    },
+                    {
+                      "key": "x-vercel-cache",
+                      "value": "MISS"
+                    },
+                    {
+                      "key": "x-vercel-enable-rewrite-caching",
+                      "value": "1"
+                    },
+                    {
+                      "key": "x-vercel-id",
+                      "value": "cdg1::iad1::xphpm-1778674572940-b65363dc3f2f"
+                    },
+                    {
+                      "key": "content-length",
+                      "value": "44"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"error\": \"Produto com id 3 não encontrado\"\n}"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "POST",
+      "item": [
+        {
+          "name": "New Post",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "https://estudo-api-eight.vercel.app/api/products",
+              "protocol": "https",
+              "host": [
+                "estudo-api-eight",
+                "vercel",
+                "app"
+              ],
+              "path": [
+                "api",
+                "products"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Create ID 3",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"name\": \"Mouse\",\n  \"description\": \"Bluetooth\",\n  \"price\": 7.99,\n  \"quantity\": 5,\n  \"active\": true,\n  \"createdAt\": \"2026-05-12T10:00:00.000Z\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://estudo-api-eight.vercel.app/api/products",
+                  "protocol": "https",
+                  "host": [
+                    "estudo-api-eight",
+                    "vercel",
+                    "app"
+                  ],
+                  "path": [
+                    "api",
+                    "products"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": ":status",
+                  "value": 201
+                },
+                {
+                  "key": "cache-control",
+                  "value": "public, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 13 May 2026 12:29:49 GMT"
+                },
+                {
+                  "key": "etag",
+                  "value": "\"wfm4u72bso3k\""
+                },
+                {
+                  "key": "server",
+                  "value": "Vercel"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=63072000; includeSubDomains; preload"
+                },
+                {
+                  "key": "x-matched-path",
+                  "value": "/api/products"
+                },
+                {
+                  "key": "x-vercel-cache",
+                  "value": "MISS"
+                },
+                {
+                  "key": "x-vercel-enable-rewrite-caching",
+                  "value": "1"
+                },
+                {
+                  "key": "x-vercel-id",
+                  "value": "cdg1::iad1::txg5r-1778675389375-bdf9119ff825"
+                },
+                {
+                  "key": "content-length",
+                  "value": "128"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 3,\n    \"name\": \"Mouse\",\n    \"description\": \"Bluetooth\",\n    \"price\": 7.99,\n    \"quantity\": 5,\n    \"active\": true,\n    \"createdAt\": \"2026-05-12T10:00:00.000Z\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Check All",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "https://estudo-api-eight.vercel.app/api/products",
+                  "protocol": "https",
+                  "host": [
+                    "estudo-api-eight",
+                    "vercel",
+                    "app"
+                  ],
+                  "path": [
+                    "api",
+                    "products"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": ":status",
+                  "value": 200
+                },
+                {
+                  "key": "age",
+                  "value": "0"
+                },
+                {
+                  "key": "cache-control",
+                  "value": "public, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 13 May 2026 12:34:15 GMT"
+                },
+                {
+                  "key": "etag",
+                  "value": "\"a63ntqfamdd0\""
+                },
+                {
+                  "key": "server",
+                  "value": "Vercel"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=63072000; includeSubDomains; preload"
+                },
+                {
+                  "key": "x-matched-path",
+                  "value": "/api/products"
+                },
+                {
+                  "key": "x-total-count",
+                  "value": "3"
+                },
+                {
+                  "key": "x-vercel-cache",
+                  "value": "MISS"
+                },
+                {
+                  "key": "x-vercel-enable-rewrite-caching",
+                  "value": "1"
+                },
+                {
+                  "key": "x-vercel-id",
+                  "value": "cdg1::iad1::4sf2v-1778675655131-6efbe8c6f2cb"
+                },
+                {
+                  "key": "content-length",
+                  "value": "472"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"id\": 1,\n        \"name\": \"Placa de Vídeo #390\",\n        \"description\": \"Com garantia de 2 anos.\",\n        \"price\": 490.08,\n        \"quantity\": 31,\n        \"active\": true,\n        \"createdAt\": \"2026-05-13T12:08:30.216Z\"\n    },\n    {\n        \"id\": 2,\n        \"name\": \"Teclado Mecânico #597\",\n        \"description\": \"Edição limitada com acabamento premium.\",\n        \"price\": 220.05,\n        \"quantity\": 50,\n        \"active\": true,\n        \"createdAt\": \"2026-05-13T12:08:30.218Z\"\n    },\n    {\n        \"id\": 3,\n        \"name\": \"Mouse\",\n        \"description\": \"Bluetooth\",\n        \"price\": 7.99,\n        \"quantity\": 5,\n        \"active\": true,\n        \"createdAt\": \"2026-05-12T10:00:00.000Z\"\n    }\n]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PUT",
+      "item": [
+        {
+          "name": "ID 3",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"id\": 3,\n    \"name\": \"Mouse\",\n    \"description\": \"Bluetooth\",\n    \"price\": 8.99,\n    \"quantity\": 5,\n    \"active\": true,\n    \"createdAt\": \"2026-05-12T10:00:00.000Z\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://estudo-api-eight.vercel.app/api/products/3",
+              "protocol": "https",
+              "host": [
+                "estudo-api-eight",
+                "vercel",
+                "app"
+              ],
+              "path": [
+                "api",
+                "products",
+                "3"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Price and Quantity ID 3",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"id\": 3,\n    \"name\": \"Mouse\",\n    \"description\": \"Bluetooth\",\n    \"price\": 7.98,\n    \"quantity\": 4,\n    \"active\": true,\n    \"createdAt\": \"2026-05-12T10:00:00.000Z\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://estudo-api-eight.vercel.app/api/products/3",
+                  "protocol": "https",
+                  "host": [
+                    "estudo-api-eight",
+                    "vercel",
+                    "app"
+                  ],
+                  "path": [
+                    "api",
+                    "products",
+                    "3"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": ":status",
+                  "value": 200
+                },
+                {
+                  "key": "cache-control",
+                  "value": "public, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 13 May 2026 12:53:31 GMT"
+                },
+                {
+                  "key": "etag",
+                  "value": "\"tkhtsrvn013k\""
+                },
+                {
+                  "key": "server",
+                  "value": "Vercel"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=63072000; includeSubDomains; preload"
+                },
+                {
+                  "key": "x-matched-path",
+                  "value": "/api/products/[id]"
+                },
+                {
+                  "key": "x-vercel-cache",
+                  "value": "MISS"
+                },
+                {
+                  "key": "x-vercel-enable-rewrite-caching",
+                  "value": "1"
+                },
+                {
+                  "key": "x-vercel-id",
+                  "value": "cdg1::iad1::snvgf-1778676810967-838dd9427345"
+                },
+                {
+                  "key": "content-length",
+                  "value": "128"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 3,\n    \"name\": \"Mouse\",\n    \"description\": \"Bluetooth\",\n    \"price\": 7.98,\n    \"quantity\": 4,\n    \"active\": true,\n    \"createdAt\": \"2026-05-12T10:00:00.000Z\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Check All",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "https://estudo-api-eight.vercel.app/api/products",
+                  "protocol": "https",
+                  "host": [
+                    "estudo-api-eight",
+                    "vercel",
+                    "app"
+                  ],
+                  "path": [
+                    "api",
+                    "products"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": ":status",
+                  "value": 200
+                },
+                {
+                  "key": "age",
+                  "value": "0"
+                },
+                {
+                  "key": "cache-control",
+                  "value": "public, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 13 May 2026 12:55:00 GMT"
+                },
+                {
+                  "key": "etag",
+                  "value": "\"1543godtpyvcv\""
+                },
+                {
+                  "key": "server",
+                  "value": "Vercel"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=63072000; includeSubDomains; preload"
+                },
+                {
+                  "key": "x-matched-path",
+                  "value": "/api/products"
+                },
+                {
+                  "key": "x-total-count",
+                  "value": "3"
+                },
+                {
+                  "key": "x-vercel-cache",
+                  "value": "MISS"
+                },
+                {
+                  "key": "x-vercel-enable-rewrite-caching",
+                  "value": "1"
+                },
+                {
+                  "key": "x-vercel-id",
+                  "value": "cdg1::iad1::4sf2v-1778676900183-73a474761409"
+                },
+                {
+                  "key": "content-length",
+                  "value": "464"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"id\": 1,\n        \"name\": \"Mouse Gamer #528\",\n        \"description\": \"Com garantia de 2 anos.\",\n        \"price\": 173.39,\n        \"quantity\": 79,\n        \"active\": true,\n        \"createdAt\": \"2026-05-13T12:49:28.715Z\"\n    },\n    {\n        \"id\": 2,\n        \"name\": \"Microfone Condensador #156\",\n        \"description\": \"Alta performance para uso diário.\",\n        \"price\": 455.3,\n        \"quantity\": 51,\n        \"active\": true,\n        \"createdAt\": \"2026-05-13T12:49:28.717Z\"\n    },\n    {\n        \"id\": 3,\n        \"name\": \"Mouse\",\n        \"description\": \"Bluetooth\",\n        \"price\": 7.98,\n        \"quantity\": 4,\n        \"active\": true,\n        \"createdAt\": \"2026-05-12T10:00:00.000Z\"\n    }\n]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PATCH",
+      "item": [
+        {
+          "name": "ID 3",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"active\": true,\n  \"price\": 874.50,\n  \"quantity\": 100\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://estudo-api-eight.vercel.app/api/products/3",
+              "protocol": "https",
+              "host": [
+                "estudo-api-eight",
+                "vercel",
+                "app"
+              ],
+              "path": [
+                "api",
+                "products",
+                "3"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Active, Price and Quantity ID 3",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"active\": true,\n  \"price\": 874.50,\n  \"quantity\": 100\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://estudo-api-eight.vercel.app/api/products/3",
+                  "protocol": "https",
+                  "host": [
+                    "estudo-api-eight",
+                    "vercel",
+                    "app"
+                  ],
+                  "path": [
+                    "api",
+                    "products",
+                    "3"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": ":status",
+                  "value": 200
+                },
+                {
+                  "key": "cache-control",
+                  "value": "public, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 13 May 2026 13:00:36 GMT"
+                },
+                {
+                  "key": "etag",
+                  "value": "\"nzofuzch4n3n\""
+                },
+                {
+                  "key": "server",
+                  "value": "Vercel"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=63072000; includeSubDomains; preload"
+                },
+                {
+                  "key": "x-matched-path",
+                  "value": "/api/products/[id]"
+                },
+                {
+                  "key": "x-vercel-cache",
+                  "value": "MISS"
+                },
+                {
+                  "key": "x-vercel-enable-rewrite-caching",
+                  "value": "1"
+                },
+                {
+                  "key": "x-vercel-id",
+                  "value": "cdg1::iad1::bpqqc-1778677236145-cd2c879b9c26"
+                },
+                {
+                  "key": "content-length",
+                  "value": "131"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 3,\n    \"name\": \"Mouse\",\n    \"description\": \"Bluetooth\",\n    \"price\": 874.5,\n    \"quantity\": 100,\n    \"active\": true,\n    \"createdAt\": \"2026-05-12T10:00:00.000Z\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Check All",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "https://estudo-api-eight.vercel.app/api/products",
+                  "protocol": "https",
+                  "host": [
+                    "estudo-api-eight",
+                    "vercel",
+                    "app"
+                  ],
+                  "path": [
+                    "api",
+                    "products"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": ":status",
+                  "value": 200
+                },
+                {
+                  "key": "age",
+                  "value": "0"
+                },
+                {
+                  "key": "cache-control",
+                  "value": "public, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 13 May 2026 13:02:51 GMT"
+                },
+                {
+                  "key": "etag",
+                  "value": "\"q82rosx6ntcy\""
+                },
+                {
+                  "key": "server",
+                  "value": "Vercel"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=63072000; includeSubDomains; preload"
+                },
+                {
+                  "key": "x-matched-path",
+                  "value": "/api/products"
+                },
+                {
+                  "key": "x-total-count",
+                  "value": "3"
+                },
+                {
+                  "key": "x-vercel-cache",
+                  "value": "MISS"
+                },
+                {
+                  "key": "x-vercel-enable-rewrite-caching",
+                  "value": "1"
+                },
+                {
+                  "key": "x-vercel-id",
+                  "value": "cdg1::iad1::gfl9v-1778677371335-24c371a30e21"
+                },
+                {
+                  "key": "content-length",
+                  "value": "467"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"id\": 1,\n        \"name\": \"Mouse Gamer #528\",\n        \"description\": \"Com garantia de 2 anos.\",\n        \"price\": 173.39,\n        \"quantity\": 79,\n        \"active\": true,\n        \"createdAt\": \"2026-05-13T12:49:28.715Z\"\n    },\n    {\n        \"id\": 2,\n        \"name\": \"Microfone Condensador #156\",\n        \"description\": \"Alta performance para uso diário.\",\n        \"price\": 455.3,\n        \"quantity\": 51,\n        \"active\": true,\n        \"createdAt\": \"2026-05-13T12:49:28.717Z\"\n    },\n    {\n        \"id\": 3,\n        \"name\": \"Mouse\",\n        \"description\": \"Bluetooth\",\n        \"price\": 874.5,\n        \"quantity\": 100,\n        \"active\": true,\n        \"createdAt\": \"2026-05-12T10:00:00.000Z\"\n    }\n]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DELETE",
+      "item": [
+        {
+          "name": "ID 3",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "https://estudo-api-eight.vercel.app/api/products/3",
+              "protocol": "https",
+              "host": [
+                "estudo-api-eight",
+                "vercel",
+                "app"
+              ],
+              "path": [
+                "api",
+                "products",
+                "3"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Success",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "https://estudo-api-eight.vercel.app/api/products/3",
+                  "protocol": "https",
+                  "host": [
+                    "estudo-api-eight",
+                    "vercel",
+                    "app"
+                  ],
+                  "path": [
+                    "api",
+                    "products",
+                    "3"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": ":status",
+                  "value": 200
+                },
+                {
+                  "key": "cache-control",
+                  "value": "public, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 13 May 2026 13:04:12 GMT"
+                },
+                {
+                  "key": "etag",
+                  "value": "\"nzofuzch4n3n\""
+                },
+                {
+                  "key": "server",
+                  "value": "Vercel"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=63072000; includeSubDomains; preload"
+                },
+                {
+                  "key": "x-matched-path",
+                  "value": "/api/products/[id]"
+                },
+                {
+                  "key": "x-vercel-cache",
+                  "value": "MISS"
+                },
+                {
+                  "key": "x-vercel-enable-rewrite-caching",
+                  "value": "1"
+                },
+                {
+                  "key": "x-vercel-id",
+                  "value": "cdg1::iad1::7fwmf-1778677451945-2c41b8323ead"
+                },
+                {
+                  "key": "content-length",
+                  "value": "131"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 3,\n    \"name\": \"Mouse\",\n    \"description\": \"Bluetooth\",\n    \"price\": 874.5,\n    \"quantity\": 100,\n    \"active\": true,\n    \"createdAt\": \"2026-05-12T10:00:00.000Z\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Check All",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": [
+            {
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "Sucess",
+                  "host": [
+                    "Sucess"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "",
+              "header": [
+                {
+                  "key": ":status",
+                  "value": 200
+                },
+                {
+                  "key": "age",
+                  "value": "0"
+                },
+                {
+                  "key": "cache-control",
+                  "value": "public, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 13 May 2026 13:05:25 GMT"
+                },
+                {
+                  "key": "etag",
+                  "value": "\"s71w0m9iki9a\""
+                },
+                {
+                  "key": "server",
+                  "value": "Vercel"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=63072000; includeSubDomains; preload"
+                },
+                {
+                  "key": "x-matched-path",
+                  "value": "/api/products"
+                },
+                {
+                  "key": "x-total-count",
+                  "value": "2"
+                },
+                {
+                  "key": "x-vercel-cache",
+                  "value": "MISS"
+                },
+                {
+                  "key": "x-vercel-enable-rewrite-caching",
+                  "value": "1"
+                },
+                {
+                  "key": "x-vercel-id",
+                  "value": "cdg1::iad1::5klfs-1778677525764-4594fcad998e"
+                },
+                {
+                  "key": "content-length",
+                  "value": "335"
+                }
+              ],
+              "cookie": [
+                {
+                  "expires": "Invalid Date",
+                  "domain": "",
+                  "path": ""
+                }
+              ],
+              "body": "[\n    {\n        \"id\": 1,\n        \"name\": \"Mouse Gamer #528\",\n        \"description\": \"Com garantia de 2 anos.\",\n        \"price\": 173.39,\n        \"quantity\": 79,\n        \"active\": true,\n        \"createdAt\": \"2026-05-13T12:49:28.715Z\"\n    },\n    {\n        \"id\": 2,\n        \"name\": \"Microfone Condensador #156\",\n        \"description\": \"Alta performance para uso diário.\",\n        \"price\": 455.3,\n        \"quantity\": 51,\n        \"active\": true,\n        \"createdAt\": \"2026-05-13T12:49:28.717Z\"\n    }\n]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
